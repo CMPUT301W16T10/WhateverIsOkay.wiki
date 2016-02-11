@@ -1,0 +1,1 @@
+[Link to the License for the app](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/LICENSE)
