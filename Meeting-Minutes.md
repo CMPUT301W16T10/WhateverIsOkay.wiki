@@ -9,7 +9,7 @@
     
 160209 Meeting 2
     
-    Venue: On Skype 
+    Venue: Skype 
     Attendees: Dave, Syed, Bruce and Sang
     Regrets: Daniel
     
@@ -19,6 +19,10 @@
     
     
 160204 Meeting 1 Week 5
+
+    Venue: Lab
+    Attendees: Bruce, Daniel, Dave, Sang, Syed
+    Regrets: None
 
     - First group meeting. Finished Project Part 1.
     - Met with the TA and went over Project Part 2 specifications.
