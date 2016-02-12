@@ -5,16 +5,16 @@
 |   13       |      01.03.01      ||
 |   14       |      01.04.01      ||
 |   15       |      01.05.01      ||
-|   21       |      02.01.01      ||
+|   21       |      02.01.01      | [testStatus](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   31       |      03.01.01      ||
 |   32       |      03.02.01      ||
 |   33       |      03.03.01      ||
 |   41       |      04.01.01      ||
 |   42       |      04.02.01      ||
-|   51       |      05.01.01      ||
+|   51       |      05.01.01      | [testBid](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   52       |      05.02.01      ||
-|   53       |      05.03.01      ||
-|   54       |      05.04.01      ||
+|   53       |      05.03.01      | [testNotification](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
+|   54       |      05.04.01      | [testViewBids](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   55       |      05.05.01      |[testBidsOnItems](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   56       |      05.06.01      ||
 |   57       |      05.07.01      ||
