@@ -18,7 +18,7 @@
 160209 Tuesday Meeting 2 Week 6
     
     Venue: Skype 
-    Attendees: Dave, Syed, Bruce and Sang
+    Attendees: Bruce, Dave, Sang, Syed
     Regrets: Daniel
     
     - Divided up the User Stories for each member to work on 
