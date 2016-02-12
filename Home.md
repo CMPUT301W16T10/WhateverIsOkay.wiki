@@ -1,5 +1,6 @@
 Apparently, this is the homepage.
 
+The working test codes are in the GameShare repository, not in the WhateverIsOkay repository.
 
 Remaining Issues for Project Part 2:
 
