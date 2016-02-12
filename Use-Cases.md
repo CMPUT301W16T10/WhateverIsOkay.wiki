@@ -1088,7 +1088,7 @@
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> Owner views the list of all owned items which have a bid placed on them. td>
+    <td> Owner views the list of all owned items which have a bid placed on them. <td>
   </tr>
 
   <tr>
@@ -1672,7 +1672,7 @@
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> 81 Make Changes OFfline To Push Later </td>
+    <td> 81 Make Changes Offline To Push Later </td>
   </tr>
 
   <tr>
@@ -1734,14 +1734,5 @@
     <td> </td>
   </tr>
 
-  <tr>
-    <td> <b> Exceptions </b>  </td>
-    <td>  </td>
-  </tr>
-
-  <tr>
-    <td> <b>1 </b>  </td>
-    <td>  </td>
-  </tr>
 </table>
 <hr />
