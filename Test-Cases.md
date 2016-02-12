@@ -21,4 +21,4 @@
 |   61       |      06.01.01      |[testViewBorrowedItems](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   62       |      06.02.01      |[testViewItemsBeingBorrowed](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   71       |      07.01.01      |[testMarkMyThingReturnedAndAvailable](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
-|   81       |      08.01.01      ||
+|   81       |      08.01.01      |testConnectivityPush|
