@@ -3,8 +3,8 @@
 |   11       |      01.01.01      |[testAddItem](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   12       |      01.02.01      | [testViewItems](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   13       |      01.03.01      ||
-|   14       |      01.04.01      |testEditItems|
-|   15       |      01.05.01      |testDeleteItems|
+|   14       |      01.04.01      |[testEditItems](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
+|   15       |      01.05.01      |[testDeleteItems](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   21       |      02.01.01      | [testStatus](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   31       |      03.01.01      ||
 |   32       |      03.02.01      ||
