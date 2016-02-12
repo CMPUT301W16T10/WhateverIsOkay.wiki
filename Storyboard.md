@@ -1,6 +1,6 @@
 Storyboard for logging in, searching an item, and placing a bid:
 
-[Click here for the link to the storyboard.](https://www.fluidui.com/editor/live/preview/p_mnTfW6RTQkSneOrwCBp5ldftfIlhrmqD.1455236066392)
+<a href = "https://www.fluidui.com/editor/live/preview/p_mnTfW6RTQkSneOrwCBp5ldftfIlhrmqD.1455236066392" target="_blank">Click here for the link to the storyboard.</a>
 
 Then, follow the following steps:
 
