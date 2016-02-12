@@ -951,11 +951,73 @@
 </table>
 <hr />
 
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 52 See My Pending Things </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Borrower (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Borrower is presented with a list of things that he/she has bidded on that are pending. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Borrower selections ‘My Pending Things’ option </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Borrower wants to view his/her pending things </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> Borrower's is displayed with a list of things that he/she has bidded on that are on pending </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
 
 
-##############################################################
-################## Insert 52 here ############################
-##############################################################
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Borrower presses the ‘My Pending Things’ button </td>
+  </tr>
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> System displays the list of pending things  </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Borrower is offline. System notifies borrower that the bid did no go through and returns to precondition state </td>
+  </tr>
+</table>
+<hr />
 
 <table width="300px">
   <tr>
