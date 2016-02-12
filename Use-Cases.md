@@ -8,7 +8,7 @@
 
   <tr>
     <td> <b>Participating Actors </b></td>
-    <td> </td>
+    <td> Owner (Primary)</td>
   </tr>
 
   <tr>
@@ -61,16 +61,111 @@
     <td> <b>1 </b>  </td>
     <td>  </td>
   </tr>
-
-
-
 </table>
 <hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 1.1 Add My Thing </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td>Owner adds a new item to their list of owned items. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Owner clicks on the Create New button.</td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Owner must be a registered user.</td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> The item is added to the Owner’s list of owned items</td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Owner clicks on the Create New button. </td>
+  </tr>
+
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> System opens an interface with item attributes to include, prompting Owner to complete. </td>
+  </tr>
+
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> Owner adds required information in all fields.  </td>
+  </tr>
+
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> Owner clicks the Save button. </td>
+  </tr>
+
+  <tr>
+    <td> <b>5 </b>  </td>
+    <td> System tells Owner the item has been successfully added. </td>
+  </tr>
+
+  <tr>
+    <td> <b>6 </b>  </td>
+    <td> System returns Owner to initiating interface. </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td>Owner does not complete all fields.  </td>
+  </tr>
+  <tr>
+    <td> <b>4.1 </b>  </td>
+    <td>System prompts user with a meaningful message regarding the missing fields.  </td>
+  </tr>
+  <tr>
+    <td> <b>4.2 </b>  </td>
+    <td>System returns to step 3.  </td>
+  </tr>
+</table>
+<hr />
+
 
 <table>
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> View My Items</td>
+    <td>1.2 View My List</td>
   </tr>
 
   <tr>
@@ -139,6 +234,137 @@
     <td> System displays no items. </td>
   </tr>
 
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 1.3 Select My Thing</td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Owner selects one thing in their list of things to view its description and status.</td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td>Owner clicks the thing he wants to view in the list of things. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Owner must know the thing that he wants to view from the list.</td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> On success, the owner is able to view the thing’s description and status.</td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> System opens the view that has a detailed description and status of the thing that has been clicked.  </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> There may be nothing in the list of things. In this case, there is no single thing the owner can click, so this case cannot be completed. </td>
+  </tr>
+
+
+
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td>1.4 Edit My Thing </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td>Owner edits the selected thing in their list of things. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>  </td>
+  </tr>
 </table>
 <hr />
 
@@ -213,10 +439,76 @@
     <td> <b> 1.1 </b>  </td>
     <td> System displays no bids. </td>
   </tr>
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>  </td>
+  </tr>
+
 
 
 </table>
 <hr />
+
 
 <table>
   <tr>
