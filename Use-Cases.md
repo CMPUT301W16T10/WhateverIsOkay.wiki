@@ -67,7 +67,7 @@
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> 1.1 Add My Thing </td>
+    <td> 11 Add My Thing </td>
   </tr>
 
   <tr>
@@ -165,7 +165,7 @@
 <table>
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td>1.2 View My List</td>
+    <td>12 View My List</td>
   </tr>
 
   <tr>
@@ -240,7 +240,7 @@
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> 1.3 Select My Thing</td>
+    <td> 13 Select My Thing</td>
   </tr>
 
   <tr>
@@ -307,7 +307,7 @@
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td>1.4 Edit My Thing </td>
+    <td>14 Edit My Thing </td>
   </tr>
 
   <tr>
@@ -383,7 +383,7 @@
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> 1.5 Delete My Thing  </td>
+    <td> 15 Delete My Thing  </td>
   </tr>
 
   <tr>
@@ -451,6 +451,60 @@
   <tr>
     <td> <b>3 </b>  </td>
     <td> Owner selects no, then proceed back to viewing the select thing status.  </td>
+  </tr>
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 31 User Profile </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Owner registers a new user profile or logs into a pre-existing one. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Owner types his user id in the start screen and presses the log in/register button. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Owner must know his/her user id. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> Owner successfuly logs into his/her User Profile. </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+################## Insert 32 to 42 here ######################
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> System logs the user into his/her User Profile page. </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
   </tr>
 </table>
 <hr />
