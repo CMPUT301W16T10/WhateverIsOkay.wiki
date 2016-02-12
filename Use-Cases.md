@@ -1014,7 +1014,11 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> Borrower is offline. System notifies borrower that the bid did no go through and returns to precondition state </td>
+    <td> Borrower is not connected to the internet. </td>
+  <tr>
+    <td> <b>1.1 </b>  </td>
+    <td> System displays that it is unable to retrieve information due to no internet connection. </td>
+
   </tr>
 </table>
 <hr />
