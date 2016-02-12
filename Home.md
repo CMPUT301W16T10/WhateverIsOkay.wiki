@@ -1,4 +1,10 @@
 Apparently, this is the homepage.
 
 
+Remaining Issues for Project Part 2:
+
+- UC 54 is not currently fulfilled by our UI Mockup, therefore,UC 54 is currently a duplicate of UC 55.
+- The name on the release plan for UC 61 and UC 62 are switched (Need to update the release plan).
+- UC from Bruce needs to be entered in the Use Case wiki and the test code.
+
 
