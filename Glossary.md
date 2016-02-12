@@ -15,6 +15,8 @@
 
 **Time Required:** Included in the item description. Refers to the amount of time required to finish an average game.  
 
+**Age:** Included in the item description. Refers to minimum age required to reasonably enjoy the game specified.  
+
   
 
 
