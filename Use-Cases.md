@@ -545,7 +545,6 @@
     <td> </td>
   </tr>
 
-
   <tr>
     <td> <b> Basic Flow </b>  </td>
     <td>  </td>
@@ -615,6 +614,75 @@
     <td> <b>5.1 </b>  </td>
     <td> System returns to profile page </td>
   </tr>
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 33 Go to Thing’s Owner </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Display the thing owner’s profile </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Owner selects the “view owner’s profile” button </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Owner is viewing an thing and would like to get more information about the thing’s owner </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> The thing owner’s profile information is displayed </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Owner is viewing a thing </td>
+  </tr>
+
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> Owner presses the owner’s username </td>
+  </tr>
+
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> System displays the owner’s information </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
 </table>
 <hr />
 
@@ -1436,5 +1504,4 @@
   </tr>
 </table>
 <hr />
-
 
