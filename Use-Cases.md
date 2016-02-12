@@ -322,12 +322,12 @@
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> </td>
+    <td> Owner views a thing. </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> </td>
+    <td> Owner must know what to edit, and select and view the thing that is going to be edited.</td>
   </tr>
 
   <tr>
@@ -348,9 +348,96 @@
 
   <tr>
     <td> <b>1 </b>  </td>
+    <td> System allows the owner to edit the fields while viewing their select item. </td>
+  </tr>
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> Owner edits the data fields and clicks the Save button. </td>
+  </tr>
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> System makes the changes made by the owner on the data and makes sure every data and views are updated accordingly. </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
     <td>  </td>
   </tr>
 
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> Owner makes an invalid edit (i.e., types characters on price) and clicks the Save button. </td>
+  </tr>
+  <tr>
+    <td> <b>2.1 </b>  </td>
+    <td> 3.1	System notifies the owner that the change cannot be made, does not change the existing data, and stays on the edit screen. </td>
+  </tr>
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 1.5 Delete My Thing  </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Owner deletes the selected item from their list of items. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td>Owner clicks the Delete button while viewing an item. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td>Owner must select and view the item that is going to be deleted. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> On success, the item is deleted from the list of their items</td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>Owner clicks on the Delete button while viewing the selected thing.  </td>
+  </tr>
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>1.	Owner clicks on the Delete button while viewing the selected thing.  </td>
+  </tr>
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>1.	Owner clicks on the Delete button while viewing the selected thing.  </td>
+  </tr>
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>1.	Owner clicks on the Delete button while viewing the selected thing.  </td>
+  </tr>
   <tr>
     <td> </td>
     <td> </td>
@@ -367,6 +454,7 @@
   </tr>
 </table>
 <hr />
+
 
 <table>
   <tr>
