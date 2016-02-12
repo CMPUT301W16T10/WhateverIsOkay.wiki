@@ -794,7 +794,86 @@
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
+    <td>56 Accept Offer On My Thing </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td>Owner accepts an existing bid on an item. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td>Owner clicks on the Accept Bid button. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td>Owner must be a registered user and must own an item with a bid on it. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> The item’s bid is accepted, the item’s status becomes Borrowed (to borrower), and all other bids are declined. </td>
+  </tr>
+
+  <tr>
     <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Owner clicks on the Accept Bid button. </td>
+  </tr>
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Owner clicks on the Accept Bid button. </td>
+  </tr>
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Owner clicks on the Accept Bid button. </td>
+  </tr>
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Owner clicks on the Accept Bid button. </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>  </td>
+  </tr>
+
+
+
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td>57 </td>
   </tr>
 
   <tr>
@@ -938,7 +1017,7 @@
 <table>
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> 61 View My Things That Are Currently Borrowed </td>
+    <td> 62 View My Things That Are Currently Borrowed </td>
   </tr>
 
   <tr>
