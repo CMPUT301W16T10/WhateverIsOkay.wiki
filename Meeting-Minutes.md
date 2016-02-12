@@ -4,7 +4,9 @@
     Attendees: Bruce, Daniel, Dave, Sang, Syed
     Regrets: None
     
-    - Created the storyboard and User Interface Mockup.
+    - Created the Storyboard and User Interface Mockup and added 
+      the corresponding wiki pages.
+    - Added the License, Use Cases and Test Cases wiki pages.
 
 160210 Wednesday Meeting 3 Week 6
     
