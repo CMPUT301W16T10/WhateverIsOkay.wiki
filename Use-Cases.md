@@ -424,19 +424,19 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td>Owner clicks on the Delete button while viewing the selected thing.  </td>
+    <td>Owner clicks on the Delete button while viewing the selected item.  </td>
   </tr>
   <tr>
-    <td> <b>1 </b>  </td>
-    <td>1.	Owner clicks on the Delete button while viewing the selected thing.  </td>
+    <td> <b>2 </b>  </td>
+    <td>System prompts a warning message if the owner really wants to delete the item. </td>
   </tr>
   <tr>
-    <td> <b>1 </b>  </td>
-    <td>1.	Owner clicks on the Delete button while viewing the selected thing.  </td>
+    <td> <b>3 </b>  </td>
+    <td>Owner selects yes to delete the item.  </td>
   </tr>
   <tr>
-    <td> <b>1 </b>  </td>
-    <td>1.	Owner clicks on the Delete button while viewing the selected thing.  </td>
+    <td> <b>4 </b>  </td>
+    <td>System deletes the item from their list of items and displays a deleted successfully message.  </td>
   </tr>
   <tr>
     <td> </td>
@@ -449,8 +449,8 @@
   </tr>
 
   <tr>
-    <td> <b>1 </b>  </td>
-    <td>  </td>
+    <td> <b>3 </b>  </td>
+    <td> Owner selects no, then proceed back to viewing the select thing status.  </td>
   </tr>
 </table>
 <hr />
