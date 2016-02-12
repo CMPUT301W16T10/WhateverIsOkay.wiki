@@ -1,13 +1,21 @@
-160210 Meeting 3
+160211 Thursday Meeting 4 Week 6
+    
+    Venue: Lab
+    Attendees: Bruce, Daniel, Dave, Sang, Syed
+    Regrets: None
+    
+    - Created the storyboard and User Interface Mockup.
+
+160210 Wednesday Meeting 3 Week 6
     
     Venue: Skype
     Attendees: Daniel, Dave, Sang, Syed
     Regrets: Bruce
     
     - Just went over the use cases and the test cases we made in order 
-    - to make sure everything was okay.
+      to make sure everything was okay.
     
-160209 Meeting 2
+160209 Tuesday Meeting 2 Week 6
     
     Venue: Skype 
     Attendees: Dave, Syed, Bruce and Sang
@@ -18,7 +26,7 @@
     - Completed the Release Planning.
     
     
-160204 Meeting 1 Week 5
+160204 Thursday Meeting 1 Week 5
 
     Venue: Lab
     Attendees: Bruce, Daniel, Dave, Sang, Syed
