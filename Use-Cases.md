@@ -784,12 +784,12 @@
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Owner selects an item on the View My Items screen.</td>
+    <td> Owner selects the View My Items menu.</td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Owner is on the View My Items screen. </td>
+    <td> Owner is on the User Profile screen. </td>
   </tr>
 
   <tr>
@@ -810,7 +810,7 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> System fetches all of the bids on the item and displays them on Existing Bids list. </td>
+    <td> System fetches all of the bids on the item and displays them on along with the name of the item on My Items list. </td>
   </tr>
 
   <tr>
