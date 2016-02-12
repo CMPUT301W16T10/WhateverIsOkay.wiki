@@ -490,8 +490,81 @@
     <td> </td>
     <td> </td>
   </tr>
-
+##############################################################
 ################## Insert 32 to 42 here ######################
+##############################################################
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 51 Bid on a Thing </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Borrower (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Place a bid on an item which is available. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Borrower selects the bid option when viewing an item. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Borrower must currently be viewing an item. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> Borrower's bid is added to the thing, and its status is now 'bidded' if it was 'available'. </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>  </td>
+  </tr>
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>  </td>
+  </tr>
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>  </td>
+  </tr>
+</table>
+<hr />
+
   <tr>
     <td> <b> Basic Flow </b>  </td>
     <td>  </td>
@@ -509,7 +582,9 @@
 </table>
 <hr />
 
-
+##############################################################
+################## Insert 52 here ############################
+##############################################################
 <table>
   <tr>
     <td> <b>Use Case Name </b></td>
