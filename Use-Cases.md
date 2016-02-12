@@ -1069,7 +1069,7 @@
   </tr>
   <tr>
     <td> <b>2 </b>  </td>
-    <td>System compiles a notifcation containing the borrower's username, item bidded on, and bid amount which is sent to owner. </td>
+    <td>System compiles a notification containing the borrower's username, item bidded on, and bid amount which is sent to owner. </td>
   </tr>
 </table>
 <hr />
