@@ -506,9 +506,7 @@
   </tr>
 </table>
 <hr />
-##############################################################
-################## Insert 32 to 42 here ######################
-##############################################################
+
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
@@ -1072,10 +1070,6 @@
   <tr>
     <td> <b>2 </b>  </td>
     <td>System compiles a notifcation containing the borrower's username, item bidded on, and bid amount which is sent to owner. </td>
-  </tr>
-  <tr>
-    <td> <b>1 </b>  </td>
-    <td>  </td>
   </tr>
 </table>
 <hr />
