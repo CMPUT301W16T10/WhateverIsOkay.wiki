@@ -1,7 +1,7 @@
 | Use Case # | Related User Story | Test Function(s) | 
 |------------|--------------------|------------------| 
 |   11       |      01.01.01      ||
-|   12       |      01.02.01      | testViewItems|
+|   12       |      01.02.01      | [testViewItems](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   13       |      01.03.01      ||
 |   14       |      01.04.01      ||
 |   15       |      01.05.01      ||
@@ -15,10 +15,10 @@
 |   52       |      05.02.01      ||
 |   53       |      05.03.01      ||
 |   54       |      05.04.01      ||
-|   55       |      05.05.01      |testBidsOnItems|
+|   55       |      05.05.01      |[testBidsOnItems](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   56       |      05.06.01      ||
 |   57       |      05.07.01      ||
-|   61       |      06.01.01      |testViewBorrowedItems|
-|   62       |      06.02.01      |testViewItemsBeingBorrowed|
+|   61       |      06.01.01      |[testViewBorrowedItems](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
+|   62       |      06.02.01      |[testViewItemsBeingBorrowed](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   71       |      07.01.01      ||
 |   81       |      08.01.01      ||
