@@ -490,6 +490,22 @@
     <td> </td>
     <td> </td>
   </tr>
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> System logs the user into his/her User Profile page. </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+</table>
+<hr />
 ##############################################################
 ################## Insert 32 to 42 here ######################
 ##############################################################
@@ -537,15 +553,19 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td>  </td>
+    <td> Borrower clicks the bid option after filling up their bid amount in the data field. </td>
   </tr>
   <tr>
-    <td> <b>1 </b>  </td>
-    <td>  </td>
+    <td> <b>2 </b>  </td>
+    <td> System asks for confirmation the borrower wants to place bid  </td>
   </tr>
   <tr>
-    <td> <b>1 </b>  </td>
-    <td>  </td>
+    <td> <b>3 </b>  </td>
+    <td> Borrower selects yes </td>
+  </tr>
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> System adds the bid to the item and marks it as an item bidded on by the borrower  </td>
   </tr>
 
   <tr>
@@ -560,10 +580,61 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td>  </td>
+    <td> Borrower enters a non numeric value. System warns borrower and remains in current state </td>
+  </tr>
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> Borrower selects no. System will return to the precondition state </td>
+  </tr>
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> Borrower is offline. System notifies borrower that the bid did no go through and returns to precondition state </td>
   </tr>
 </table>
 <hr />
+
+
+
+##############################################################
+################## Insert 52 here ############################
+##############################################################
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 53 Notify Owner of Bid </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> None </td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Send notification to owner indicating a bid. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Borrower makes a bid on one of the owner's things. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Owner has a thing marked as available or bidded. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> Notification appears for owner. </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
 
   <tr>
     <td> <b> Basic Flow </b>  </td>
@@ -572,23 +643,25 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> System logs the user into his/her User Profile page. </td>
+    <td> Borrower makes a bid on an item.  </td>
   </tr>
-
   <tr>
-    <td> </td>
-    <td> </td>
+    <td> <b>2 </b>  </td>
+    <td>System compiles a notifcation containing the borrower's username, item bidded on, and bid amount which is sent to owner. </td>
+  </tr>
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>  </td>
   </tr>
 </table>
 <hr />
 
-##############################################################
-################## Insert 52 here ############################
-##############################################################
+
+
 <table>
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> See Bids On My Items </td>
+    <td> 54 See Offers on My Things </td>
   </tr>
 
   <tr>
