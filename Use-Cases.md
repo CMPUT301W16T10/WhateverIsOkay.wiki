@@ -838,16 +838,32 @@
     <td> Owner clicks on the Accept Bid button. </td>
   </tr>
   <tr>
-    <td> <b>1 </b>  </td>
-    <td> Owner clicks on the Accept Bid button. </td>
+    <td> <b>2 </b>  </td>
+    <td> System prompts Owner if they wish to accept the bid. </td>
   </tr>
   <tr>
-    <td> <b>1 </b>  </td>
-    <td> Owner clicks on the Accept Bid button. </td>
+    <td> <b>3 </b>  </td>
+    <td> Owner clicks yes. </td>
   </tr>
   <tr>
-    <td> <b>1 </b>  </td>
-    <td> Owner clicks on the Accept Bid button. </td>
+    <td> <b>4 </b>  </td>
+    <td> System changes item’s status to Borrowed. </td>
+  </tr>
+  <tr>
+    <td> <b>5 </b>  </td>
+    <td> System changes item’s borrower to Borrower and rate to Rate from Bid. </td>
+  </tr>
+  <tr>
+    <td> <b>6 </b>  </td>
+    <td> System declines all other outstanding Bids on item. </td>
+  </tr>
+  <tr>
+    <td> <b>7 </b>  </td>
+    <td> System notifies Owner the bid has been successfully accepted. </td>
+  </tr>
+  <tr>
+    <td> <b>8 </b>  </td>
+    <td> System returns to Owner’s List of Things With Bids. </td>
   </tr>
 
   <tr>
@@ -862,7 +878,32 @@
 
   <tr>
     <td> <b>1 </b>  </td>
+    <td> Owner clicks no. </td>
+  </tr>
+
+  <tr>
+    <td> <b>2</b>  </td>
+    <td> System notifies Owner the bid was not accepted. </td>
+  </tr>
+
+  <tr>
+    <td> <b>3</b>  </td>
+    <td> Exit use case. </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Open Issues </b>  </td>
     <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Other Borrowers not notified of decline. </td>
   </tr>
 
 
@@ -873,7 +914,7 @@
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td>57 </td>
+    <td>57 Decline Offer On My Thing </td>
   </tr>
 
   <tr>
@@ -883,22 +924,22 @@
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> </td>
+    <td> Owner declines an existing bid on an item. </td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> </td>
+    <td> Owner clicks on the Decline Bid button. </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> </td>
+    <td> Owner must be a registered user and must own an item with a bid on it. </td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> </td>
+    <td> The item’s bid is declined and removed from the item’s current bids. </td>
   </tr>
 
   <tr>
@@ -914,9 +955,27 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td>  </td>
+    <td> Owner clicks on the Decline Bid button.  </td>
+  </tr>
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> System prompts Owner if they wish to decline the bid.  </td>
   </tr>
 
+  <tr>
+    <td> <b>3</b>  </td>
+    <td> Owner clicks yes.  </td>
+  </tr>
+
+  <tr>
+    <td> <b>4</b>  </td>
+    <td> System removes bid from item’s current bids.  </td>
+  </tr>
+
+  <tr>
+    <td> <b>5 </b>  </td>
+    <td> System notifies Owner the bid has been successfully declined.  </td>
+  </tr>
   <tr>
     <td> </td>
     <td> </td>
@@ -928,8 +987,31 @@
   </tr>
 
   <tr>
-    <td> <b>1 </b>  </td>
+    <td> <b>3 </b>  </td>
+    <td> Owner clicks no. </td>
+  </tr>
+  <tr>
+    <td> <b>3.1 </b>  </td>
+    <td> System notifies Owner the bid was not declined. </td>
+  </tr>
+  <tr>
+    <td> <b>3.2 </b>  </td>
+    <td> Exit use case. </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Open Issues </b>  </td>
     <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Borrower not notified of decline. </td>
   </tr>
 
 
