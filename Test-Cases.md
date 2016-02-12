@@ -15,9 +15,9 @@
 |   52       |      05.02.01      ||
 |   53       |      05.03.01      | [testNotification](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   54       |      05.04.01      | [testViewBids](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
-|   55       |      05.05.01      |[testAcceptOfferOnMyThing](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
-|   56       |      05.06.01      |[testDeclineOfferOnMyThing](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
-|   57       |      05.07.01      |[testBidsOnItems](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
+|   55       |      05.05.01      |[testBidsOnItems](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
+|   56       |      05.06.01      |[testAcceptOfferOnMyThing](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
+|   57       |      05.07.01      |[testDeclineOfferOnMyThing](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   61       |      06.01.01      |[testViewBorrowedItems](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   62       |      06.02.01      |[testViewItemsBeingBorrowed](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
 |   71       |      07.01.01      |[testMarkMyThingReturnedAndAvailable](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/bobby/exchangeapp/ItemTest.java)|
