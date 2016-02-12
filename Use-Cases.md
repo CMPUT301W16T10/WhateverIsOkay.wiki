@@ -512,6 +512,115 @@
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
+    <td> 32 Edit User Profile </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Make changes to the owner's profile information </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Owner selects the “edit profile” button to access the Edit User Profile page then makes changes to the information </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> The owner must be a registered user and be on the edit profile screen and then make valid changes to the profile information </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> The owner's changes to the profile is saved and updates previous view to display the update </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Owner is on his/her profile page </td>
+  </tr>
+
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> Owner selects “Edit My Profile” </td>
+  </tr>
+
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> System displays new view with editable text fields for profile information </td>
+  </tr>
+
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> Owner makes changes to the editable text fields </td>
+  </tr>
+
+  <tr>
+    <td> <b>5 </b>  </td>
+    <td> Owner presses “Save Profile” </td>
+  </tr>
+
+  <tr>
+    <td> <b>6 </b>  </td>
+    <td> System updates the profile and profile page </td>
+  </tr>
+
+  <tr>
+    <td> <b>7 </b>  </td>
+    <td> System returns to profile page </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> Owner enters invalid characters to a field </td>
+  </tr>
+
+  <tr>
+    <td> <b>4.1 </b>  </td>
+    <td> System display an invalid character/string has been entered and notifies user to enter something valid </td>
+  </tr>
+
+  <tr>
+    <td> <b>5 </b>  </td>
+    <td> Owner presses “Cancel” </td>
+  </tr>
+
+  <tr>
+    <td> <b>5.1 </b>  </td>
+    <td> System returns to profile page </td>
+  </tr>
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
     <td> 51 Bid on a Thing </td>
   </tr>
 
