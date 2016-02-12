@@ -1,4 +1,4 @@
-<h2> Sample Table </h2>
+<h2> Use Cases </h2>
 <p> copy and reuse </p>
 <table width="300px">
   <tr>
@@ -657,11 +657,75 @@
 <hr />
 
 
+<table>
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 54 See My Things with Offers </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary) </td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Owner views the list of all owned items which have a bid placed on them. td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Owner selects an item on the View My Items screen.</td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Owner is on the View My Items screen. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> Owner is viewing a list of things and current bids.</td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> System fetches all of the bids on the item and displays them on Existing Bids list. </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b> 1 </b>  </td>
+    <td>Owner is not connected to internet. System notifies owner and remains on the precondition screen. </td>
+  </tr>
+</table>
+<hr />
+
 
 <table>
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> 54 See Offers on My Things </td>
+    <td> 55 See Offers on My Things </td>
   </tr>
 
   <tr>
@@ -702,11 +766,6 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> System finds all bids pertaining to the item specified by the user, when they select the item. </td>
-  </tr>
-
-  <tr>
-    <td> <b>2 </b>  </td>
     <td> System finds all bids pertaining to the item specified by the user, when they select the item. </td>
   </tr>
 
@@ -803,7 +862,7 @@
 <table>
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> View My Borrowed Items </td>
+    <td>  61 View Things I Have Borrowed Currently </td>
   </tr>
 
   <tr>
@@ -879,7 +938,7 @@
 <table>
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> View My Items Being Borrowed </td>
+    <td> 61 View My Things That Are Currently Borrowed </td>
   </tr>
 
   <tr>
@@ -948,6 +1007,163 @@
     <td>  System displays no items.</td>
   </tr>
 
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 71 Mark My Thing Returned and Available </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Owner marks a Borrowed item that they own as Available upon its return. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Owner clicks on the Mark Returned button. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Owner must be a registered user and must own an item that currently has Borrowed status. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> The item’s status is returned to Available. </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Owner clicks on the Mark Returned button. </td>
+  </tr>
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> System prompts user to agree that the item is returned. </td>
+  </tr>
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> Owner clicks yes. </td>
+  </tr>
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> System notifies Owner the item is now Available. </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> Owner clicks no.  </td>
+  </tr>
+  <tr>
+    <td> <b>3.1 </b>  </td>
+    <td> Exit use case. </td>
+  </tr>
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 81 Make Changes OFfline To Push Later </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Add a thing when offline, and automatically push it when online. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Owner adds a thing when offline. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Owner is offline. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> Owner's new thing is pushed when the owner is online. </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Owner creates a new thing. </td>
+  </tr>
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> System notes that owner is offline and logs change to be pushed. </td>
+  </tr>
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> Owner goes online. </td>
+  </tr>
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> System pushes added things automatically (without prompt). </td>
+  </tr>
+
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td>  </td>
+  </tr>
 </table>
 <hr />
 
