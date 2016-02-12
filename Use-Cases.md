@@ -517,27 +517,27 @@
 
   <tr>
     <td> <b>Participating Actors </b></td>
-    <td> Owner (Primary)</td>
+    <td> User (Primary)</td>
   </tr>
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> Make changes to the owner's profile information </td>
+    <td> Make changes to the User's profile information </td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Owner selects the “edit profile” button to access the Edit User Profile page then makes changes to the information </td>
+    <td> User selects the “edit profile” button to access the Edit User Profile page then makes changes to the information </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> The owner must be a registered user and be on the edit profile screen and then make valid changes to the profile information </td>
+    <td> The User must be a registered user and be on the edit profile screen and then make valid changes to the profile information </td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> The owner's changes to the profile is saved and updates previous view to display the update </td>
+    <td> The User's changes to the profile is saved and updates previous view to display the update </td>
   </tr>
 
   <tr>
@@ -552,12 +552,12 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> Owner is on his/her profile page </td>
+    <td> User is on his/her profile page </td>
   </tr>
 
   <tr>
     <td> <b>2 </b>  </td>
-    <td> Owner selects “Edit My Profile” </td>
+    <td> User selects “Edit My Profile” </td>
   </tr>
 
   <tr>
@@ -567,12 +567,12 @@
 
   <tr>
     <td> <b>4 </b>  </td>
-    <td> Owner makes changes to the editable text fields </td>
+    <td> User makes changes to the editable text fields </td>
   </tr>
 
   <tr>
     <td> <b>5 </b>  </td>
-    <td> Owner presses “Save Profile” </td>
+    <td> User presses “Save Profile” </td>
   </tr>
 
   <tr>
@@ -597,7 +597,7 @@
 
   <tr>
     <td> <b>4 </b>  </td>
-    <td> Owner enters invalid characters to a field </td>
+    <td> User enters invalid characters to a field </td>
   </tr>
 
   <tr>
@@ -607,7 +607,7 @@
 
   <tr>
     <td> <b>5 </b>  </td>
-    <td> Owner presses “Cancel” </td>
+    <td> User presses “Cancel” </td>
   </tr>
 
   <tr>
@@ -625,7 +625,7 @@
 
   <tr>
     <td> <b>Participating Actors </b></td>
-    <td> Owner (Primary)</td>
+    <td> User (Primary)</td>
   </tr>
 
   <tr>
@@ -635,17 +635,17 @@
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Owner selects the “view owner’s profile” button </td>
+    <td> User selects the “view owner’s profile” button </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Owner is viewing an thing and would like to get more information about the thing’s owner </td>
+    <td> User is viewing an thing and would like to get more information about the thing’s owner </td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> The thing owner’s profile information is displayed </td>
+    <td> The thing's owner's profile information is displayed </td>
   </tr>
 
   <tr>
@@ -660,12 +660,12 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> Owner is viewing a thing </td>
+    <td> User is viewing a thing </td>
   </tr>
 
   <tr>
     <td> <b>2 </b>  </td>
-    <td> Owner presses the owner’s username </td>
+    <td> User presses the owner’s username </td>
   </tr>
 
   <tr>
@@ -683,6 +683,187 @@
     <td>  </td>
   </tr>
 
+  <tr>
+    <td> <b> 2 </b>  </td>
+    <td> User is not connected to the internet </td>
+  </tr>
+
+  <tr>
+    <td> <b> 2.1 </b>  </td>
+    <td> System displays that the User is not connected to the internet and please try again later. </td>
+  </tr>
+
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 41 Search For Things By Keyword </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> User (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> User finds things after entering keyword </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> User presses the ‘Search’ field </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> The user knows what keywords he/she wants to enter </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> The user is presented with a list of all things that are currently not borrowed and the thing’s description contains all of the keywords </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> User presses on the search text field </td>
+  </tr>
+
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> System prompts user for input </td>
+  </tr>
+
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> User enters keywords </td>
+  </tr>
+
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> User presses on ‘Search’ button </td>
+  </tr>
+
+  <tr>
+    <td> <b>5 </b>  </td>
+    <td> System lists matching things  </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> User enters invalid characters to a field </td>
+  </tr>
+
+  <tr>
+    <td> <b>3.1 </b>  </td>
+    <td> System display an invalid character/string has been entered and notifies user to enter something valid </td>
+  </tr>
+
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> User presses “Cancel” </td>
+  </tr>
+
+  <tr>
+    <td> <b>4.1 </b>  </td>
+    <td> System returns to profile page </td>
+  </tr>
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 42 Search For All Things </td>
+  </tr>
+
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> User (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> User is presented with a list of all things that are not currently borrowed with its description, owner username, and status. </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> User has pressed the ‘Search’ button </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> The user has searched for things </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> The search results are displayed with the thing’s description, owner username, and status </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> User pressed the ‘Search’ button </td>
+  </tr>
+
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> System displays things with its description, owner username, and status </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> User does not have connection to the internet. </td>
+  </tr>
+
+  <tr>
+    <td> <b>2.1 </b>  </td>
+    <td> System displays that it is unable to retrieve information due to no internet connection." </td>
+  </tr>
 </table>
 <hr />
 
@@ -1504,4 +1685,3 @@
   </tr>
 </table>
 <hr />
-
