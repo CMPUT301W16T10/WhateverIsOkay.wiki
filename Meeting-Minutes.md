@@ -7,6 +7,9 @@
     - Created the UML Class Diagram and uploaded it into the 
       UML Class Diagram wiki page.
     - Updated the wiki's Use Cases diagram to address the feedback.
+    - Updated the release planning to show the diagram on the wiki page.
+    - Merged GameShare and Whateverisokay repos together to address the feedback.
+    - Updated some codes in the repo.
 
 160211 Thursday Meeting 4 Week 6
     
