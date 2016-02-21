@@ -1,3 +1,13 @@
+160221 Sunday Meeting 5 Reading Week
+    
+    Venue: Lab
+    Attendees: Bruce, Daniel, Dave, Sang, Syed
+    Regrets: None
+    
+    - Created the UML Class Diagram and uploaded it into the 
+      UML Class Diagram wiki page.
+    - Updated the wiki's Use Cases diagram to address the feedback.
+
 160211 Thursday Meeting 4 Week 6
     
     Venue: Lab
