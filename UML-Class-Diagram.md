@@ -1,1 +1,1 @@
-Link to UML
+[Link to UML Class Diagram](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/docs/Release%20Planning%20Documents/WhateverIsOkay_ReleasePlanning_V1.pdf)
