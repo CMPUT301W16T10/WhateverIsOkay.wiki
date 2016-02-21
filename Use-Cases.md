@@ -5,7 +5,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 11 Add My Thing </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 01.01.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testAddItem</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Owner (Primary)</td>
@@ -103,7 +110,14 @@
     <td> <b>Use Case Name </b></td>
     <td>12 View My List</td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 01.02.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testViewItem</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Owner (Primary)</td>
@@ -178,7 +192,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 13 Select My Thing</td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 01.03.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testSelectItem</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Owner (Primary)</td>
@@ -245,7 +266,14 @@
     <td> <b>Use Case Name </b></td>
     <td>14 Edit My Thing </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 01.04.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testEditItem</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Owner (Primary)</td>
@@ -321,7 +349,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 15 Delete My Thing  </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 01.05.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testDeleteItem</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Owner (Primary)</td>
@@ -396,7 +431,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 31 User Profile </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 03.01.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testUserProfile</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Owner (Primary)</td>
@@ -448,7 +490,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 32 Edit User Profile </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 03.02.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testUpdateProfile</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> User (Primary)</td>
@@ -556,7 +605,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 33 Go to Thing’s Owner </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 03.03.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testGetOwnerInfo</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> User (Primary)</td>
@@ -635,7 +691,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 41 Search For Things By Keyword </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 04.01.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testSearchKeyword</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> User (Primary)</td>
@@ -733,7 +796,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 42 Search For All Things </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 04.02.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testSearchAllThings</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> User (Primary)</td>
@@ -806,7 +876,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 51 Bid on a Thing </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 05.01.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testBid</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Borrower (Primary)</td>
@@ -890,7 +967,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 52 See My Pending Things </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 05.02.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testSeePendingItems</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Borrower (Primary)</td>
@@ -962,7 +1046,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 53 Notify Owner of Bid </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 05.03.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testNotification</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> None </td>
@@ -1016,7 +1107,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 54 See My Things with Offers </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 05.04.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testViewBids</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Owner (Primary) </td>
@@ -1081,7 +1179,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 55 See Offers on My Things </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 05.05.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testBidsOnItems</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Owner (Primary) </td>
@@ -1150,7 +1255,14 @@
     <td> <b>Use Case Name </b></td>
     <td>56 Accept Offer On My Thing </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 05.06.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testAcceptOfferOnMyThing</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Owner (Primary)</td>
@@ -1270,7 +1382,14 @@
     <td> <b>Use Case Name </b></td>
     <td>57 Decline Offer On My Thing </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 05.07.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testDeclineOfferOnMyThing</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Owner (Primary)</td>
@@ -1379,7 +1498,14 @@
     <td> <b>Use Case Name </b></td>
     <td>  61 View Things I Have Borrowed Currently </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 06.01.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testViewBorrowedItems</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Borrower (Primary) </td>
@@ -1455,7 +1581,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 62 View My Things That Are Currently Borrowed </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 06.02.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testViewItemsBeingBorrowed</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Owner (Primary) </td>
@@ -1530,7 +1663,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 71 Mark My Thing Returned and Available </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 07.01.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testMarkMyThingReturnedAndAvailable</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Owner (Primary)</td>
@@ -1610,7 +1750,14 @@
     <td> <b>Use Case Name </b></td>
     <td> 81 Make Changes Offline To Push Later </td>
   </tr>
-
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 08.01.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testConnectivityPush</a> </td>
+  </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
     <td> Owner (Primary)</td>
