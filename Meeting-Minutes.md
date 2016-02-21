@@ -1,6 +1,6 @@
 160221 Sunday Meeting 5 Reading Week
     
-    Venue: Lab
+    Venue: CSC 1-21 (10:00 - 15:00)
     Attendees: Bruce, Daniel, Dave, Sang, Syed
     Regrets: None
     
