@@ -9,8 +9,8 @@
 |   31       |      03.01.01      |[testUserProfile](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
 |   32       |      03.02.01      |[testUpdateProfile](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
 |   33       |      03.03.01      |[testGetOwnerInfo](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
-|   41       |      04.01.01      |[testGetOwnerInfo](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
-|   42       |      04.02.01      |[testSearchKeyword](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
+|   41       |      04.01.01      |[testSearchKeyword](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
+|   42       |      04.02.01      |[testSearchAllThings](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
 |   51       |      05.01.01      | [testBid](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
 |   52       |      05.02.01      |[testSeePendingItems](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
 |   53       |      05.03.01      | [testNotification](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
