@@ -1,0 +1,12 @@
+Addressed Feedback:<br/><br/>
+
+<table style="width:100%"><tr><td><q><i> - Controller and the views are missing fields and methods.</i></q></td></tr></table>
+<br/>
+<table style="width:100%"><tr><td><q><i>- What is the controller for? For example, you can have a UserController (that controls login and register stuff) and another SearchController (like the one we had in ElasticSearch lab).</i></q></td></tr></table>
+<br/>
+<table style="width:100%"><tr><td><q><i>- Somehow separate between M, V and C classes (like by showing them in different colors).</i></q></td></tr></table>
+
+Added colour to the UML Diagram separating Models, Views, and Controllers.  
+
+<br/>
+Project Part 4 Link(s):<br/><br/>
