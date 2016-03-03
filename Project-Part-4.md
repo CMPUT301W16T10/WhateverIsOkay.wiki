@@ -6,7 +6,7 @@ Addressed Feedback:<br/><br/>
 <br/>
 <table style="width:100%"><tr><td><q><i>- Somehow separate between M, V and C classes (like by showing them in different colors).</i></q></td></tr></table>
 
-Added colour to the UML Diagram separating Models, Views, and Controllers.  
+Added colour to the UML Diagram separating Models, Views, and Controllers.  <a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/wiki/UML-Class-Diagram" target="_blank">Link to the UML Diagram Wiki page</a>
 
 <br/>
 Project Part 4 Link(s):<br/><br/>
