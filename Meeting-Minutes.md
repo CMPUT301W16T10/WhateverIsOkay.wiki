@@ -15,8 +15,7 @@
         - Add : Dave
         - Delete : Daniel 
         - Mode Stuff : Dave
-
-   - tried creating new gitignore (Did not work)
+    - tried creating new gitignore (Did not work)
  
 160221 Sunday Meeting 5 Reading Week
     
