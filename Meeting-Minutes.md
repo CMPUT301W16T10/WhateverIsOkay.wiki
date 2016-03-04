@@ -1,3 +1,23 @@
+160303 Thursday Meeting 6 Week 8
+    
+    Venue: Lab (15:30 - :00)
+    Attendees: Bruce, Daniel, Dave, Sang, Syed
+    Regrets: None
+    
+    - decided to remove item viewing activities (activity_borrowed_items, activity_my_items) and replace with just these:
+         - view_item (list a single item)
+         - view_item_list (list several items in a list)
+    - Functionalities for next week's prototype. 
+        - Division of Labour.
+        - User login scheme: Sang
+        - Search : Syed
+        - Edit : Bruce
+        - Add : Dave
+        - Delete : Daniel 
+        - Mode Stuff : Dave
+
+   - tried creating new gitignore (Did not work)
+ 
 160221 Sunday Meeting 5 Reading Week
     
     Venue: CSC 1-21 (10:00 - 15:00)
