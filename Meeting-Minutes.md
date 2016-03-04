@@ -1,6 +1,6 @@
 160303 Thursday Meeting 6 Week 8
     
-    Venue: Lab (15:30 - :00)
+    Venue: Lab (15:30 - 17:40)
     Attendees: Bruce, Daniel, Dave, Sang, Syed
     Regrets: None
     
