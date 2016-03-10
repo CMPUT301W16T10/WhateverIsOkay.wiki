@@ -1,3 +1,21 @@
+160310 Tuesday Meeting 8 Week 9
+    
+    Venue: Lab (20:00 - 22:00)
+    Attendees: Bruce, Daniel, Dave, Sang, Syed
+    Regrets: None
+    
+    - Tested the current version of our App.
+    - Met with Ali to discuss about project part 4
+
+
+160308 Tuesday Meeting 7 Week 9
+    
+    Venue: Skype (20:00 - 22:00)
+    Attendees: Bruce, Daniel, Dave, Sang, Syed
+    Regrets: None
+    
+    - Divided up the work for Week of 160307.
+
 160303 Thursday Meeting 6 Week 8
     
     Venue: Lab (15:30 - 17:40)
