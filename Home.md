@@ -26,8 +26,8 @@ For each source code file, you should have a brief introductory comment describi
 
 Test Cases:
 Provide JUnit test cases for your use cases. The interface to your model should be complete (and documented, above); however, the implementation need not be complete. Applying test-driven development, the test suite should test every step of every use case (not only the working part). Some tests will obviously fail because of incomplete functionality, and that is fine. Deliver the test code to your source repository. If you have test data files, also include those. Test the use cases and ensure that the intent of the use case is encoded in the use case tests.
-* Unit tests (including those that will fail currently)
-* UI tests (including those that will fail currently)
+* Unit tests (including those that will fail currently AND those for new User Stories)
+* UI tests (including those that will fail currently AND those for new User Stories)
 * Test data files also?
 
 Object-Oriented Design:
@@ -37,6 +37,7 @@ Update your object-oriented design using a UML class diagram (or diagrams), incl
 Release Planning:
 Plan the major use cases and user stories that need to be done for project part 5. This plan will likely evolve and should be maintained up-to-date in your team wiki. It should be clear from the plan the progress towards satisfying all the specified requirements.
 * Update Release Planning (version 4 if necessary, but version 3 is already up)
+* Write Use Cases for new User Stories
 
 Reuse Statement:
 Document instances of software reuse. Give proper credit to the original developers. Obtain approval for the use of third-party libraries as appropriate. Enter this information in your team wiki.
