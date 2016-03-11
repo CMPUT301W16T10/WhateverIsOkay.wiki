@@ -1823,7 +1823,7 @@
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> 91 Use Case Name </td>
+    <td> 91 Add Photo </td>
   </tr>
   <tr>
     <td> <b>Related User Story </b></td>
@@ -1912,7 +1912,7 @@
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> 92 Use Case Name </td>
+    <td> 92 Delete Photo </td>
   </tr>
   <tr>
     <td> <b>Related User Story </b></td>
@@ -2001,7 +2001,7 @@
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> 93 Use Case Name </td>
+    <td> 93 View Photo </td>
   </tr>
   <tr>
     <td> <b>Related User Story </b></td>
@@ -2090,7 +2090,7 @@
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> 94 Use Case Name </td>
+    <td> 94 Limit Photo Size </td>
   </tr>
   <tr>
     <td> <b>Related User Story </b></td>
@@ -2179,7 +2179,7 @@
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> 101 Use Case Name </td>
+    <td> 101 Mark Location </td>
   </tr>
   <tr>
     <td> <b>Related User Story </b></td>
@@ -2268,7 +2268,7 @@
 <table width="300px">
   <tr>
     <td> <b>Use Case Name </b></td>
-    <td> 102 Use Case Name </td>
+    <td> 102 View Location </td>
   </tr>
   <tr>
     <td> <b>Related User Story </b></td>
