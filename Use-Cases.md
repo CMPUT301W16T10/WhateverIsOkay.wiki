@@ -1819,3 +1819,537 @@
 
 </table>
 <hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 91 Use Case Name </td>
+  </tr>
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 09.01.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">Test Name</a> </td>
+  </tr>
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Goal </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Trigger </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Precondition </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> Post Condition </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Step 1 </td>
+  </tr>
+
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> Step 2 </td>
+  </tr>
+
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> Step 3  </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> Exception  </td>
+  </tr>
+  <tr>
+    <td> <b>4.1 </b>  </td>
+    <td> Exception Step 1  </td>
+  </tr>
+  <tr>
+    <td> <b>4.2 </b>  </td>
+    <td> Exception Step 2 </td>
+  </tr>
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 92 Use Case Name </td>
+  </tr>
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 09.02.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">Test Name</a> </td>
+  </tr>
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Goal </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Trigger </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Precondition </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> Post Condition </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Step 1 </td>
+  </tr>
+
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> Step 2 </td>
+  </tr>
+
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> Step 3  </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> Exception  </td>
+  </tr>
+  <tr>
+    <td> <b>4.1 </b>  </td>
+    <td> Exception Step 1  </td>
+  </tr>
+  <tr>
+    <td> <b>4.2 </b>  </td>
+    <td> Exception Step 2 </td>
+  </tr>
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 93 Use Case Name </td>
+  </tr>
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 09.03.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">Test Name</a> </td>
+  </tr>
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Goal </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Trigger </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Precondition </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> Post Condition </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Step 1 </td>
+  </tr>
+
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> Step 2 </td>
+  </tr>
+
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> Step 3  </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> Exception  </td>
+  </tr>
+  <tr>
+    <td> <b>4.1 </b>  </td>
+    <td> Exception Step 1  </td>
+  </tr>
+  <tr>
+    <td> <b>4.2 </b>  </td>
+    <td> Exception Step 2 </td>
+  </tr>
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 94 Use Case Name </td>
+  </tr>
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 09.04.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">Test Name</a> </td>
+  </tr>
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Sys Admin </td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Goal </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Trigger </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Precondition </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> Post Condition </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Step 1 </td>
+  </tr>
+
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> Step 2 </td>
+  </tr>
+
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> Step 3  </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> Exception  </td>
+  </tr>
+  <tr>
+    <td> <b>4.1 </b>  </td>
+    <td> Exception Step 1  </td>
+  </tr>
+  <tr>
+    <td> <b>4.2 </b>  </td>
+    <td> Exception Step 2 </td>
+  </tr>
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 101 Use Case Name </td>
+  </tr>
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 10.01.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">Test Name</a> </td>
+  </tr>
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Owner (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Goal </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Trigger </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Precondition </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> Post Condition </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Step 1 </td>
+  </tr>
+
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> Step 2 </td>
+  </tr>
+
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> Step 3  </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> Exception  </td>
+  </tr>
+  <tr>
+    <td> <b>4.1 </b>  </td>
+    <td> Exception Step 1  </td>
+  </tr>
+  <tr>
+    <td> <b>4.2 </b>  </td>
+    <td> Exception Step 2 </td>
+  </tr>
+</table>
+<hr />
+
+<table width="300px">
+  <tr>
+    <td> <b>Use Case Name </b></td>
+    <td> 102 Use Case Name </td>
+  </tr>
+  <tr>
+    <td> <b>Related User Story </b></td>
+    <td> 10.02.01 </td>
+  </tr>
+  <tr>
+    <td> <b>Test Function(s) </b></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">Test Name</a> </td>
+  </tr>
+  <tr>
+    <td> <b>Participating Actors </b></td>
+    <td> Borrower (Primary)</td>
+  </tr>
+
+  <tr>
+    <td> <b>Goal </b></td>
+    <td> Goal </td>
+  </tr>
+
+  <tr>
+    <td> <b>Trigger </b></td>
+    <td> Trigger </td>
+  </tr>
+
+  <tr>
+    <td> <b>Precondition </b></td>
+    <td> Precondition </td>
+  </tr>
+
+  <tr>
+    <td> <b>Postcondition </b></td>
+    <td> Post Condition </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+
+  <tr>
+    <td> <b> Basic Flow </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>1 </b>  </td>
+    <td> Step 1 </td>
+  </tr>
+
+  <tr>
+    <td> <b>2 </b>  </td>
+    <td> Step 2 </td>
+  </tr>
+
+  <tr>
+    <td> <b>3 </b>  </td>
+    <td> Step 3  </td>
+  </tr>
+
+  <tr>
+    <td> </td>
+    <td> </td>
+  </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> Exception  </td>
+  </tr>
+  <tr>
+    <td> <b>4.1 </b>  </td>
+    <td> Exception Step 1  </td>
+  </tr>
+  <tr>
+    <td> <b>4.2 </b>  </td>
+    <td> Exception Step 2 </td>
+  </tr>
+</table>
+<hr />
