@@ -12,3 +12,5 @@ Added colour to the UML Diagram separating Models, Views, and Controllers.  <a h
 Project Part 4 Link(s):<br/><br/>
 
 Insert link to APK
+
+<a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/wiki/Reuse-Statements" target="_blank"> Reuse Statements </a>
