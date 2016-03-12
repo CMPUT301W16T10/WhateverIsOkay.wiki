@@ -1831,7 +1831,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">Test Name</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testAddPhoto</a> </td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -1840,22 +1840,22 @@
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> Goal </td>
+    <td> Add a photo to an owner’s item </td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Trigger </td>
+    <td> Owner selects the “Add Photo” button on the edit item screen </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Precondition </td>
+    <td> Registered user who owns an item goes into edit the item </td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> Post Condition </td>
+    <td> A photo is associated with the item </td>
   </tr>
 
   <tr>
@@ -1871,17 +1871,27 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> Step 1 </td>
+    <td> Owner selects the “Add Photo” button </td>
   </tr>
 
   <tr>
     <td> <b>2 </b>  </td>
-    <td> Step 2 </td>
+    <td> System prompts Owner to select an photo to use </td>
   </tr>
 
   <tr>
     <td> <b>3 </b>  </td>
-    <td> Step 3  </td>
+    <td> Owner selects a representative photo </td>
+  </tr>
+
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> System adds the selected photo to the item </td>
+  </tr>
+
+  <tr>
+    <td> <b>5 </b>  </td>
+    <td> System confirms the addition to the Owner </td>
   </tr>
 
   <tr>
@@ -1895,16 +1905,16 @@
   </tr>
 
   <tr>
-    <td> <b>4 </b>  </td>
-    <td> Exception  </td>
+    <td> <b>2 </b>  </td>
+    <td> Item already has a photo </td>
   </tr>
   <tr>
-    <td> <b>4.1 </b>  </td>
-    <td> Exception Step 1  </td>
+    <td> <b>2.1 </b>  </td>
+    <td> System prompts user that the item has an photo already and would Owner like to continue </td>
   </tr>
   <tr>
-    <td> <b>4.2 </b>  </td>
-    <td> Exception Step 2 </td>
+    <td> <b>2.2 </b>  </td>
+    <td> Owner selects either “no” (photo addition cancelled) or “yes” (returns to basic flow step 2) </td>
   </tr>
 </table>
 <hr />
@@ -1920,7 +1930,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">Test Name</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testDeletePhoto</a> </td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -1929,22 +1939,22 @@
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> Goal </td>
+    <td> Delete a photo associated with an item the Owner owns </td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Trigger </td>
+    <td> Owner selects the “Delete Photo” button </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Precondition </td>
+    <td> Registered user who owns an item goes into edit the item </td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> Post Condition </td>
+    <td> Item’s photo is deleted </td>
   </tr>
 
   <tr>
@@ -1960,17 +1970,27 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> Step 1 </td>
+    <td> Owner selects the “Delete Photo” button </td>
   </tr>
 
   <tr>
     <td> <b>2 </b>  </td>
-    <td> Step 2 </td>
+    <td> System prompts Owner if sure they wish to delete the photo </td>
   </tr>
 
   <tr>
     <td> <b>3 </b>  </td>
-    <td> Step 3  </td>
+    <td> Owner selects “yes”  </td>
+  </tr>
+
+  <tr>
+    <td> <b>4 </b>  </td>
+    <td> System delete photo  </td>
+  </tr>
+
+  <tr>
+    <td> <b>5 </b>  </td>
+    <td> System tells user the deletion was successful </td>
   </tr>
 
   <tr>
@@ -1984,17 +2004,22 @@
   </tr>
 
   <tr>
-    <td> <b>4 </b>  </td>
-    <td> Exception  </td>
+    <td> <b>2 </b>  </td>
+    <td> No photo to delete  </td>
   </tr>
   <tr>
-    <td> <b>4.1 </b>  </td>
-    <td> Exception Step 1  </td>
+    <td> <b>2.1 </b>  </td>
+    <td>  System tells Owner there is no photo to delete </td>
   </tr>
   <tr>
-    <td> <b>4.2 </b>  </td>
-    <td> Exception Step 2 </td>
+    <td> <b>3 </b>  </td>
+    <td> Owner selects “no” </td>
   </tr>
+  <tr>
+    <td> <b>3.1 </b>  </td>
+    <td> System tells Owner the operation was cancelled </td>
+  </tr>
+
 </table>
 <hr />
 
@@ -2009,31 +2034,31 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">Test Name</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testViewPhoto</a> </td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
-    <td> Owner (Primary)</td>
+    <td> Owner or Borrower as User (Primary)</td>
   </tr>
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> Goal </td>
+    <td> User views an enlarged photo related to an item</td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Trigger </td>
+    <td> User clicks the photo thumbnail</td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Precondition </td>
+    <td> User is registered and is viewing an item (either his own item in new/edit mode or borrower viewing in view mode </td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> Post Condition </td>
+    <td> The image is shown in larger format to the User </td>
   </tr>
 
   <tr>
@@ -2049,17 +2074,17 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> Step 1 </td>
+    <td> User clicks the photo thumbnail</td>
   </tr>
 
   <tr>
     <td> <b>2 </b>  </td>
-    <td> Step 2 </td>
+    <td> A screen shows the image in larger view mode </td>
   </tr>
 
   <tr>
     <td> <b>3 </b>  </td>
-    <td> Step 3  </td>
+    <td> User selects “back” button to return to previous screen</td>
   </tr>
 
   <tr>
@@ -2073,19 +2098,16 @@
   </tr>
 
   <tr>
-    <td> <b>4 </b>  </td>
-    <td> Exception  </td>
+    <td> <b>2 </b>  </td>
+    <td> Item does not have a photo </td>
   </tr>
   <tr>
-    <td> <b>4.1 </b>  </td>
-    <td> Exception Step 1  </td>
-  </tr>
-  <tr>
-    <td> <b>4.2 </b>  </td>
-    <td> Exception Step 2 </td>
+    <td> <b>2.1 </b>  </td>
+    <td> System tells User the item has no photo to show  </td>
   </tr>
 </table>
 <hr />
+
 
 <table width="300px">
   <tr>
