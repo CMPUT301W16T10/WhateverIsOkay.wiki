@@ -948,10 +948,6 @@
   </tr>
 
   <tr>
-    <td> <b>1 </b>  </td>
-    <td> Borrower enters a non numeric value. System warns borrower and remains in current state </td>
-  </tr>
-  <tr>
     <td> <b>2 </b>  </td>
     <td> Borrower selects no. System will return to the precondition state </td>
   </tr>
