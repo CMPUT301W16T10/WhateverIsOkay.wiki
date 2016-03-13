@@ -135,12 +135,12 @@
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Owner must be a registered user. </td>
+    <td> Owner must be a registered user and logged in. </td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> The list of items added to the app by the owner is displayed, along with the item descriptions and statuses </td>
+    <td> The list of items added belonging to the logged in user is displayed, along with the item descriptions and statuses </td>
   </tr>
 
   <tr>
