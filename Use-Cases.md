@@ -130,7 +130,7 @@
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Owner clicks on the View My Items button. </td>
+    <td> Owner clicks on the VIEW MY ITEMS button. </td>
   </tr>
 
   <tr>
@@ -1518,7 +1518,7 @@
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Borrower clicks on the CURRENTYL button. </td>
+    <td> Borrower clicks on the CURRENTLY BORROWED ITEMS button. </td>
   </tr>
 
   <tr>
