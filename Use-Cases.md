@@ -1518,7 +1518,7 @@
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Borrower clicks on the View My Borrowed Items button. </td>
+    <td> Borrower clicks on the CURRENTYL button. </td>
   </tr>
 
   <tr>
