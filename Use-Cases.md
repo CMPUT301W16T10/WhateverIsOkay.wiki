@@ -1222,6 +1222,8 @@
   <tr>
     <td> <b>1 </b>  </td>
     <td> System finds all bids pertaining to the item specified by the user, when they select the item. </td>
+    <td> <b>2 </b>  </td>
+    <td> System displays bids. </td>
   </tr>
 
   <tr>
