@@ -655,7 +655,7 @@
 
   <tr>
     <td> <b>2 </b>  </td>
-    <td> User presses the owner’s username </td>
+    <td> User presses the view owner’s profile button </td>
   </tr>
 
   <tr>
