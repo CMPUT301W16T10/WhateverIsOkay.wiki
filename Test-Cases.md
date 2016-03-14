@@ -25,6 +25,6 @@
 |   91       |      09.01.01      |[testAddPhoto](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
 |   92       |      09.02.01      |[testDeletePhoto](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
 |   93       |      09.03.01      |[testViewPhoto](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
-|   94       |      09.04.01      |[Test Name](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
-|   101       |      10.01.01      |[Test Name](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
-|   102       |      10.02.01      |[Test Name](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
+|   94       |      09.04.01      |[testCheckPhotoSize](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
+|   101       |      10.01.01      |[testMarkGeoLocation](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
+|   102       |      10.02.01      |[testViewGeoLocation](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
