@@ -16,7 +16,7 @@ Your system will be demonstrated in the lab and its source code will be inspecte
 
 The code base must be synchronized with the test cases and the requirements spec and the UML diagrams.
 * <strike>Update test cases to match code attributes, methods</strike>
-* Ensure test cases run and pass
+* <strike>Ensure test cases run and pass</strike>
 * <strike>Update UML to match code separation, attributes, methods</strike>
 
 Code Documentation:
@@ -26,7 +26,7 @@ For each source code file, you should have a brief introductory comment describi
 
 Test Cases:
 Provide JUnit test cases for your use cases. The interface to your model should be complete (and documented, above); however, the implementation need not be complete. Applying test-driven development, the test suite should test every step of every use case (not only the working part). Some tests will obviously fail because of incomplete functionality, and that is fine. Deliver the test code to your source repository. If you have test data files, also include those. Test the use cases and ensure that the intent of the use case is encoded in the use case tests.
-* Unit tests (including those that will fail currently AND those for new User Stories)
+* <strike>Unit tests (including those that will fail currently AND those for new User Stories)</strike>
 * UI tests (including those that will fail currently AND those for new User Stories)
 * Test data files also?
 
