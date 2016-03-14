@@ -41,4 +41,4 @@ Plan the major use cases and user stories that need to be done for project part 
 
 Reuse Statement:
 Document instances of software reuse. Give proper credit to the original developers. Obtain approval for the use of third-party libraries as appropriate. Enter this information in your team wiki.
-* Ensure we have proper citation for JEST and other code we are using
+* >strike>Ensure we have proper citation for JEST and other code we are using</strike>
