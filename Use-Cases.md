@@ -30,7 +30,7 @@
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Owner must be a registered user.</td>
+    <td> Owner must be a registered user and is currently on the "view my items" screen.</td>
   </tr>
 
   <tr>
@@ -56,12 +56,12 @@
 
   <tr>
     <td> <b>2 </b>  </td>
-    <td> System opens an interface with item attributes to include, prompting Owner to complete. </td>
+    <td> System opens an interface with item attributes to include for Owner to complete. </td>
   </tr>
 
   <tr>
     <td> <b>3 </b>  </td>
-    <td> Owner adds required information in all fields.  </td>
+    <td> Owner adds required information in as many fields as Owner deems necessary.  </td>
   </tr>
 
   <tr>
@@ -89,18 +89,6 @@
     <td>  </td>
   </tr>
 
-  <tr>
-    <td> <b>4 </b>  </td>
-    <td>Owner does not complete all fields.  </td>
-  </tr>
-  <tr>
-    <td> <b>4.1 </b>  </td>
-    <td>System prompts user with a meaningful message regarding the missing fields.  </td>
-  </tr>
-  <tr>
-    <td> <b>4.2 </b>  </td>
-    <td>System returns to step 3.  </td>
-  </tr>
 </table>
 <hr />
 
