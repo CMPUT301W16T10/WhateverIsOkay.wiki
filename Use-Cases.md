@@ -1237,7 +1237,7 @@
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td>Owner must be a registered user and must own an item with a bid on it. </td>
+    <td>Owner must be a registered user and must own an item with a bid on it and is currently viewing the item. </td>
   </tr>
 
   <tr>
@@ -1258,15 +1258,15 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> Owner clicks on the Accept Bid button. </td>
+    <td> Owner clicks on the bid to accept. </td>
   </tr>
   <tr>
     <td> <b>2 </b>  </td>
-    <td> System prompts Owner if they wish to accept the bid. </td>
+    <td> System prompts Owner if they wish to accept the bid, decline the bid or cancel. </td>
   </tr>
   <tr>
     <td> <b>3 </b>  </td>
-    <td> Owner clicks yes. </td>
+    <td> Owner clicks accept. </td>
   </tr>
   <tr>
     <td> <b>4 </b>  </td>
@@ -1286,7 +1286,7 @@
   </tr>
   <tr>
     <td> <b>8 </b>  </td>
-    <td> System returns to Owner’s List of Things With Bids. </td>
+    <td> System returns to initiating screen. </td>
   </tr>
 
   <tr>
@@ -1300,18 +1300,13 @@
   </tr>
 
   <tr>
-    <td> <b>1 </b>  </td>
-    <td> Owner clicks no. </td>
+    <td> <b>3 </b>  </td>
+    <td> Owner clicks cancel. </td>
   </tr>
 
   <tr>
-    <td> <b>2</b>  </td>
-    <td> System notifies Owner the bid was not accepted. </td>
-  </tr>
-
-  <tr>
-    <td> <b>3</b>  </td>
-    <td> Exit use case. </td>
+    <td> <b>3.1</b>  </td>
+    <td> System returns to viewing the item </td>
   </tr>
 
   <tr>
@@ -1364,7 +1359,7 @@
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Owner must be a registered user and must own an item with a bid on it. </td>
+    <td> Owner must be a registered user and must own an item with a bid on it and must be currently viewing the item. </td>
   </tr>
 
   <tr>
@@ -1385,16 +1380,16 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> Owner clicks on the Decline Bid button.  </td>
+    <td> Owner clicks on the bid in question.  </td>
   </tr>
   <tr>
     <td> <b>2 </b>  </td>
-    <td> System prompts Owner if they wish to decline the bid.  </td>
+    <td> System prompts Owner if they wish to accept the bid, decline the bid, or cancel.  </td>
   </tr>
 
   <tr>
     <td> <b>3</b>  </td>
-    <td> Owner clicks yes.  </td>
+    <td> Owner clicks decline.  </td>
   </tr>
 
   <tr>
@@ -1418,15 +1413,12 @@
 
   <tr>
     <td> <b>3 </b>  </td>
-    <td> Owner clicks no. </td>
+    <td> Owner clicks cancel. </td>
   </tr>
+
   <tr>
     <td> <b>3.1 </b>  </td>
-    <td> System notifies Owner the bid was not declined. </td>
-  </tr>
-  <tr>
-    <td> <b>3.2 </b>  </td>
-    <td> Exit use case. </td>
+    <td> System returns to viewing the item. </td>
   </tr>
 
   <tr>
