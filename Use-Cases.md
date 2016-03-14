@@ -603,27 +603,27 @@
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
-    <td> User (Primary)</td>
+    <td> Owner (Primary)</td>
   </tr>
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> Display the thing owner’s profile </td>
+    <td> Display the Game's Owner’s profile </td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> User selects the “view owner’s profile” button </td>
+    <td> Owner presses the “VIEW OWNER” button </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> User is viewing an thing and would like to get more information about the thing’s owner </td>
+    <td> Owner is viewing an Item and wants to view the Item's Owner </td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> The thing's owner's profile information is displayed </td>
+    <td> The Item's Owner's User Profile page is displayed </td>
   </tr>
 
   <tr>
@@ -638,12 +638,12 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> User is viewing a thing </td>
+    <td> Owner is viewing an Item</td>
   </tr>
 
   <tr>
     <td> <b>2 </b>  </td>
-    <td> User presses the view owner’s profile button </td>
+    <td> User presses the "VIEW OWNER" button </td>
   </tr>
 
   <tr>
@@ -689,27 +689,27 @@
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
-    <td> User (Primary)</td>
+    <td> Borrower (Primary)</td>
   </tr>
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> User finds things after entering keyword </td>
+    <td> Borrower finds Items after entering keyword(s) </td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> User presses the ‘Search’ field </td>
+    <td> Borrower types in keywords in the search field in the "Search for Items" page S</td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> The user knows what keywords he/she wants to enter </td>
+    <td> The user knows what keywords he/she wants to enter</td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> The user is presented with a list of all things that are currently not borrowed and the thing’s description contains all of the keywords </td>
+    <td> The Borrower is presented with a list of all Items that are currently not borrowed and the Items' description contains all of the keywords </td>
   </tr>
 
   <tr>
@@ -724,27 +724,17 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> User presses on the search text field </td>
+    <td> Borrower presses on the search text field </td>
   </tr>
 
   <tr>
     <td> <b>2 </b>  </td>
-    <td> System prompts user for input </td>
+    <td> Borrower types in keywords </td>
   </tr>
 
   <tr>
     <td> <b>3 </b>  </td>
-    <td> User enters keywords </td>
-  </tr>
-
-  <tr>
-    <td> <b>4 </b>  </td>
-    <td> User presses on ‘Search’ button </td>
-  </tr>
-
-  <tr>
-    <td> <b>5 </b>  </td>
-    <td> System lists matching things  </td>
+    <td> System displays Items whose description contains the keywords </td>
   </tr>
 
   <tr>
@@ -758,24 +748,15 @@
   </tr>
 
   <tr>
-    <td> <b>3 </b>  </td>
-    <td> User enters invalid characters to a field </td>
+    <td> <b>2 </b>  </td>
+    <td> Borrower enters invalid characters to a field </td>
   </tr>
 
   <tr>
-    <td> <b>3.1 </b>  </td>
+    <td> <b>2.1 </b>  </td>
     <td> System display an invalid character/string has been entered and notifies user to enter something valid </td>
   </tr>
 
-  <tr>
-    <td> <b>4 </b>  </td>
-    <td> User presses “Cancel” </td>
-  </tr>
-
-  <tr>
-    <td> <b>4.1 </b>  </td>
-    <td> System returns to profile page </td>
-  </tr>
 </table>
 <hr />
 
@@ -794,22 +775,22 @@
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
-    <td> User (Primary)</td>
+    <td> Borrower (Primary)</td>
   </tr>
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> User is presented with a list of all things that are not currently borrowed with its description, owner username, and status. </td>
+    <td> Borrower is presented with a list of all Items that are not currently borrowed with its description, owner username, and status. </td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> User has pressed the ‘Search’ button </td>
+    <td> Borrower presses ‘SEARCH FOR ITEMS’ button </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> The user has searched for things </td>
+    <td> The Borrower is on the User Profile page </td>
   </tr>
 
   <tr>
@@ -829,12 +810,12 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> User pressed the ‘Search’ button </td>
+    <td> Borrower presses the ‘SEARCH FOR ITEMS’ button </td>
   </tr>
 
   <tr>
     <td> <b>2 </b>  </td>
-    <td> System displays things with its description, owner username, and status </td>
+    <td> System displays a list of Items with its description, owner username, and status </td>
   </tr>
 
   <tr>
@@ -966,22 +947,22 @@
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> Borrower is presented with a list of things that he/she has bidded on that are pending. </td>
+    <td> Borrower is presented with a list of Items he/she has bidded on that are pending. </td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Borrower selections ‘My Pending Things’ option </td>
+    <td> Borrower presses the ‘VIEW MY BIDS PLACED’ button</td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Borrower wants to view his/her pending things </td>
+    <td> Borrower wants to view his/her Items that he/she has bidded on and are pending </td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> Borrower's is displayed with a list of things that he/she has bidded on that are on pending </td>
+    <td> Borrower is displayed with a list of Items he/she has bidded on that are pending </td>
   </tr>
 
   <tr>
@@ -997,11 +978,11 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> Borrower presses the ‘My Pending Things’ button </td>
+    <td> Borrower presses the ‘VIEW MY BIDS PLACED’ button </td>
   </tr>
   <tr>
     <td> <b>2 </b>  </td>
-    <td> System displays the list of pending things  </td>
+    <td> System displays the list of pending Items</td>
   </tr>
 
   <tr>
