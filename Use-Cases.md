@@ -2170,7 +2170,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testNotifyGeoLocation</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testMarkGeoLocation</a> </td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -2256,7 +2256,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank"> testGeoViewLocation </a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank"> testViewGeoLocation </a> </td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
