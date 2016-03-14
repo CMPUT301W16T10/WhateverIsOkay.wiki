@@ -15,7 +15,7 @@ Added colour to the UML Diagram separating Models, Views, and Controllers.
 
 <b>Code Base of Prototype</b><br/>
 <a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/tree/master/app" target="_blank"> Link to the App Folder </a><br/>
-Insert link to APK
+<a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/tree/master/bin" target="_blank"> Link to the APK file </a>
 
 <b>Code Documentation</b><br/>
 Insert link to Javadocs (stored in doc/)
