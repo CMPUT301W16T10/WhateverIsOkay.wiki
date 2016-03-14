@@ -207,22 +207,22 @@
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> Owner selects one thing in their list of things to view its description and status.</td>
+    <td> Owner selects a item in the list of items to view its status and bids placed, view or edit its description, or accept a bid.</td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td>Owner clicks the thing he wants to view in the list of things. </td>
+    <td>Owner clicks an item he wants to view in My Items screen. </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Owner must know the thing that he wants to view from the list.</td>
+    <td> Owner must be in the My Items screen</td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> On success, the owner is able to view the thing’s description and status.</td>
+    <td> On success, the owner is able to view the item's status, description and bids placed, edit its description or accept a bid.</td>
   </tr>
 
   <tr>
@@ -238,7 +238,7 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> System opens the view that has a detailed description and status of the thing that has been clicked.  </td>
+    <td> System opens the view that has a detailed description, status and bids placed of the item that has been clicked.  </td>
   </tr>
 
   <tr>
@@ -281,17 +281,17 @@
 
   <tr>
     <td> <b>Goal </b></td>
-    <td>Owner edits the selected thing in their list of things. </td>
+    <td>Owner edits the selected item in their list of items. </td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Owner views a thing. </td>
+    <td> Owner selects the item he/she wants to edit from the My Items screen. </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Owner must know what to edit, and select and view the thing that is going to be edited.</td>
+    <td> Owner must know what to edit, and be in the My Items screen after pressing View My Items button from the User Profile screen.</td>
   </tr>
 
   <tr>
@@ -339,7 +339,7 @@
   </tr>
   <tr>
     <td> <b>2.1 </b>  </td>
-    <td> 3.1	System notifies the owner that the change cannot be made, does not change the existing data, and stays on the edit screen. </td>
+    <td> System notifies the owner that the change cannot be made, does not change the existing data, and stays on the edit screen. </td>
   </tr>
 </table>
 <hr />
@@ -369,12 +369,12 @@
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td>Owner clicks the Delete button while viewing an item. </td>
+    <td> Owner selects the item he/she wants to delete from the My Items screen. </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td>Owner must select and view the item that is going to be deleted. </td>
+    <td> Owner must know what to delete, and be in the My Items screen after pressing View My Items button from the User Profile screen.</td>
   </tr>
 
   <tr>
@@ -395,7 +395,7 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td>Owner clicks on the Delete button while viewing the selected item.  </td>
+    <td>Owner clicks on the Delete button while viewing the selected item in the View Item screen.  </td>
   </tr>
   <tr>
     <td> <b>2 </b>  </td>
@@ -407,7 +407,7 @@
   </tr>
   <tr>
     <td> <b>4 </b>  </td>
-    <td>System deletes the item from their list of items and displays a deleted successfully message.  </td>
+    <td>System deletes the item from their list of items, updates accordingly and displays a deleted successfully message.  </td>
   </tr>
   <tr>
     <td> </td>
@@ -421,7 +421,7 @@
 
   <tr>
     <td> <b>3 </b>  </td>
-    <td> Owner selects no, then proceed back to viewing the select thing status.  </td>
+    <td> Owner selects no, then proceed back to viewing the select item in the View Item screen.  </td>
   </tr>
 </table>
 <hr />
@@ -446,17 +446,17 @@
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> Owner registers a new user profile or logs into a pre-existing one. </td>
+    <td> Owner views the User Profile page with editable contact information and menu buttons. </td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Owner types his user id in the start screen and presses the log in/register button. </td>
+    <td> Owner types a username and password in the start screen and presses the log in/register button. </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Owner must know his/her user id. </td>
+    <td> Owner must start the app and be on the Login screen, and know his/her username and password, or have a set of username and password in mind. </td>
   </tr>
 
   <tr>
@@ -482,6 +482,18 @@
     <td> </td>
     <td> </td>
   </tr>
+
+  <tr>
+    <td> <b> Exceptions </b>  </td>
+    <td>  </td>
+  </tr>
+
+  <tr>
+    <td> <b> 1 </b>  </td>
+    <td> Username is already used but the password is wrong, therefore raises a wrong password error and remains in the Login screen. (Could be that the owner typed the wrong password or tried to register an existing username.  </td>
+  </tr>
+
+
 </table>
 <hr />
 
@@ -2120,31 +2132,31 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">Test Name</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testCheckPhotoSize</a> </td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
-    <td> Sys Admin </td>
+    <td> User (Primary) </td>
   </tr>
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> Goal </td>
+    <td> Limit the size of each photograph to be under 65536 bytes in size</td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Trigger </td>
+    <td> User clicks the Add Photo button. </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Precondition </td>
+    <td> User must be in Add Item or Edit Item View. </td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> Post Condition </td>
+    <td> The photo is added. </td>
   </tr>
 
   <tr>
@@ -2160,17 +2172,12 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> Step 1 </td>
+    <td> System checks that the size of the photo is under 65536 bytes. </td>
   </tr>
 
   <tr>
     <td> <b>2 </b>  </td>
-    <td> Step 2 </td>
-  </tr>
-
-  <tr>
-    <td> <b>3 </b>  </td>
-    <td> Step 3  </td>
+    <td> System adds the photo to the item. </td>
   </tr>
 
   <tr>
@@ -2184,17 +2191,14 @@
   </tr>
 
   <tr>
-    <td> <b>4 </b>  </td>
-    <td> Exception  </td>
+    <td> <b>1 </b>  </td>
+    <td> Size of the photo is greater than 65536 bytes.  </td>
   </tr>
   <tr>
-    <td> <b>4.1 </b>  </td>
-    <td> Exception Step 1  </td>
+    <td> <b>1.1 </b>  </td>
+    <td> System notifies the user that the size is too large and does not add the photo.  </td>
   </tr>
-  <tr>
-    <td> <b>4.2 </b>  </td>
-    <td> Exception Step 2 </td>
-  </tr>
+
 </table>
 <hr />
 
@@ -2209,7 +2213,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">Test Name</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testNotifyGeoLocation</a> </td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -2218,22 +2222,22 @@
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> Goal </td>
+    <td> Select and notify the bidder of the geo location on map of where for him/her to receive the item. </td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Trigger </td>
+    <td> Owner clicks the Accept button after clicking the bid. </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Precondition </td>
+    <td> Onwer must be in the ViewItem screen of a bidded item. </td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> Post Condition </td>
+    <td> The bidder is notified of the geo location on map to meet. </td>
   </tr>
 
   <tr>
@@ -2249,17 +2253,17 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> Step 1 </td>
+    <td> System opens a new intent on where the owner can specify a location on map. </td>
   </tr>
 
   <tr>
     <td> <b>2 </b>  </td>
-    <td> Step 2 </td>
+    <td> Owner selects a locaton using geo location or map functionality then clicks the Send button. </td>
   </tr>
 
   <tr>
     <td> <b>3 </b>  </td>
-    <td> Step 3  </td>
+    <td> System sends a notification to the bidder of the location to meet. </td>
   </tr>
 
   <tr>
@@ -2273,17 +2277,14 @@
   </tr>
 
   <tr>
-    <td> <b>4 </b>  </td>
-    <td> Exception  </td>
+    <td> <b> 2 </b>  </td>
+    <td> Owner's app closes while on the select a location screen.  </td>
   </tr>
   <tr>
-    <td> <b>4.1 </b>  </td>
-    <td> Exception Step 1  </td>
+    <td> <b> 2.1 </b>  </td>
+    <td> System does not commit the Accept bid on that item.  </td>
   </tr>
-  <tr>
-    <td> <b>4.2 </b>  </td>
-    <td> Exception Step 2 </td>
-  </tr>
+
 </table>
 <hr />
 
@@ -2298,7 +2299,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">Test Name</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank"> testGeoViewLocation </a> </td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -2307,22 +2308,22 @@
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> Goal </td>
+    <td> View the geo location on map of where the owner of thing (lender) specified to meet. </td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> Trigger </td>
+    <td> Select the thing in the Currently Borrowed Items list. </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> Precondition </td>
+    <td> Borrower must be in the Currently Borrowed Items Screen. </td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> Post Condition </td>
+    <td> The borrower can view the geo locaton on the map to meet with lender. </td>
   </tr>
 
   <tr>
@@ -2338,40 +2339,9 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> Step 1 </td>
+    <td> The borrower can view the geo location and the location on map to meet up with the lender. </td>
   </tr>
 
-  <tr>
-    <td> <b>2 </b>  </td>
-    <td> Step 2 </td>
-  </tr>
 
-  <tr>
-    <td> <b>3 </b>  </td>
-    <td> Step 3  </td>
-  </tr>
-
-  <tr>
-    <td> </td>
-    <td> </td>
-  </tr>
-
-  <tr>
-    <td> <b> Exceptions </b>  </td>
-    <td>  </td>
-  </tr>
-
-  <tr>
-    <td> <b>4 </b>  </td>
-    <td> Exception  </td>
-  </tr>
-  <tr>
-    <td> <b>4.1 </b>  </td>
-    <td> Exception Step 1  </td>
-  </tr>
-  <tr>
-    <td> <b>4.2 </b>  </td>
-    <td> Exception Step 2 </td>
-  </tr>
 </table>
 <hr />
