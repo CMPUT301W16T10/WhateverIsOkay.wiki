@@ -32,4 +32,8 @@ Reuse Statements:
             *    https://github.com/ssl0920/lonelyTwitter/commit/db9a6a55d6213405ec5274a97e04982975eac065
                 *    Usage: Approved (from the CMPUT 301 labs)            
 
-3. 
+3. ViewItem.java:
+    *    setupNewMode(), setupEditMode()
+        *    Reuse: 
+            *    http://developer.android.com/guide/topics/ui/notifiers/toasts.html
+                *    Usage: Approved (Open Source) 
