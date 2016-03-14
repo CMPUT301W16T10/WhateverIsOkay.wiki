@@ -1,4 +1,6 @@
-Addressed Feedback:<br/><br/>
+<b>Project Part 4 Link(s):</b><br/><br/>
+
+<b>Addressed Feedback:</b><br/><br/>
 
 <table style="width:100%"><tr><td><q><i> - Controller and the views are missing fields and methods.</i></q></td></tr></table>
 Addressed in the new UML diagram.
@@ -10,11 +12,24 @@ Addressed in the new UML diagram.
 
 <table style="width:100%"><tr><td><q><i>- Somehow separate between M, V and C classes (like by showing them in different colors).</i></q></td></tr></table>
 
-Added colour to the UML Diagram separating Models, Views, and Controllers.  <a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/wiki/UML-Class-Diagram" target="_blank">Link to the UML Diagram Wiki page</a>
+Added colour to the UML Diagram separating Models, Views, and Controllers.
 
-<br/>
-Project Part 4 Link(s):<br/><br/>
-
+<b>Code Base of Prototype</b><br/><br/>
+<a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/tree/master/app" target="_blank"> Link to the App Folder </a><br/>
 Insert link to APK
 
-<a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/wiki/Reuse-Statements" target="_blank"> Reuse Statements </a>
+<b>Code Documentation</b><br/><br/>
+Insert link to Javadocs (stored in doc/)
+
+<b>Test Cases</b><br/><br/>
+<a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/wiki/Test-Cases" target="_blank"> Link to the Test Cases Wiki page </a><br/>
+App UI testing and Unit Tests are included in the source code.
+
+<b>Object-Oriented Design</b><br/><br/>
+<a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/wiki/UML-Class-Diagram" target="_blank">Link to the UML Diagram Wiki page</a>
+
+<b>Release Planning</b><br/><br/>
+<a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/wiki/Release-Planning" target="_blank"> Link to the Release Planning Wiki page</a>
+
+<b>Reuse Statement</b><br/><br/>
+<a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/wiki/Reuse-Statements" target="_blank"> Link to the Reuse Statements Wiki page </a>
