@@ -512,27 +512,27 @@
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
-    <td> User (Primary)</td>
+    <td> Owner (Primary)</td>
   </tr>
 
   <tr>
     <td> <b>Goal </b></td>
-    <td> Make changes to the User's profile information </td>
+    <td> Owner make changes to the User Profile page </td>
   </tr>
 
   <tr>
     <td> <b>Trigger </b></td>
-    <td> User selects the “edit profile” button to access the Edit User Profile page then makes changes to the information </td>
+    <td> Owner edits his/her Name/Email/Phone and then presses the UPDATE button </td>
   </tr>
 
   <tr>
     <td> <b>Precondition </b></td>
-    <td> The User must be a registered user and be on the edit profile screen and then make valid changes to the profile information </td>
+    <td> Owner must be logged in and be on the User Profile screen, and then make valid changes to the text fields </td>
   </tr>
 
   <tr>
     <td> <b>Postcondition </b></td>
-    <td> The User's changes to the profile is saved and updates previous view to display the update </td>
+    <td> Owner successfully updates his/her User Profile </td>
   </tr>
 
   <tr>
@@ -547,37 +547,22 @@
 
   <tr>
     <td> <b>1 </b>  </td>
-    <td> User is on his/her profile page </td>
+    <td> Owner is on his/her User Profile page </td>
   </tr>
 
   <tr>
     <td> <b>2 </b>  </td>
-    <td> User selects “Edit My Profile” </td>
+    <td> Owner edits Name/Email/Phone text fields </td>
   </tr>
 
   <tr>
     <td> <b>3 </b>  </td>
-    <td> System displays new view with editable text fields for profile information </td>
+    <td> Owner presses the UPDATE button </td>
   </tr>
 
   <tr>
     <td> <b>4 </b>  </td>
-    <td> User makes changes to the editable text fields </td>
-  </tr>
-
-  <tr>
-    <td> <b>5 </b>  </td>
-    <td> User presses “Save Profile” </td>
-  </tr>
-
-  <tr>
-    <td> <b>6 </b>  </td>
-    <td> System updates the profile and profile page </td>
-  </tr>
-
-  <tr>
-    <td> <b>7 </b>  </td>
-    <td> System returns to profile page </td>
+    <td> System updates the profile and profile page and pops up an alert displaying "Updated" </td>
   </tr>
 
   <tr>
@@ -591,24 +576,15 @@
   </tr>
 
   <tr>
-    <td> <b>4 </b>  </td>
+    <td> <b>2 </b>  </td>
     <td> User enters invalid characters to a field </td>
   </tr>
 
   <tr>
-    <td> <b>4.1 </b>  </td>
+    <td> <b>2.1 </b>  </td>
     <td> System display an invalid character/string has been entered and notifies user to enter something valid </td>
   </tr>
 
-  <tr>
-    <td> <b>5 </b>  </td>
-    <td> User presses “Cancel” </td>
-  </tr>
-
-  <tr>
-    <td> <b>5.1 </b>  </td>
-    <td> System returns to profile page </td>
-  </tr>
 </table>
 <hr />
 
