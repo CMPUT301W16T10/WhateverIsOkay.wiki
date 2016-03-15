@@ -5,19 +5,19 @@ For Project Part 4,
 
 The 5 test users currently in the system are:
 
-Username: Bruce
-Password: 1
+1. Username: Bruce 
+<p>Password: 1
 
-Username: Daniel
-Password: 123
+2. Username: Daniel
+<p>Password: 123
 
-Username: Dave
-Password: 123
+3. Username: Dave
+<p>Password: 123
 
-Username: Sang
-Password: 1
+4. Username: Sang
+<p>Password: 1
 
-Username Syed
-Password: 123
+5. Username: Syed
+<p>Password: 123
 
 Please feel free to log-in and browse any of the users or create a new user.
