@@ -10,6 +10,8 @@
     - Sang: Map
     - Bruce: Wow Factor
 
+    - Missing: login/register separation, fix login screen in general, race conditions, fix bugs
+
 
 
 
