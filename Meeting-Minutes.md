@@ -1,5 +1,20 @@
 160310 Tuesday Meeting 8 Week 9
     
+    Venue: Lab (16:00 - 17:00)
+    Attendees: Bruce, Daniel, Dave, Sang, Syed
+    Regrets: None
+    
+    - Dave: Images
+    - Syed: Offline
+    - Daniel: Notifications
+    - Sang: Map
+    - Bruce: Wow Factor
+
+
+
+
+160310 Tuesday Meeting 8 Week 9
+    
     Venue: Lab (20:00 - 22:00)
     Attendees: Bruce, Daniel, Dave, Sang, Syed
     Regrets: None
