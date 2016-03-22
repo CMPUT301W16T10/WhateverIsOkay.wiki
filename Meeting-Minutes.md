@@ -1,4 +1,4 @@
-160310 Tuesday Meeting 8 Week 9
+160310 Thursday Meeting 8 Week 9
     
     Venue: Lab (16:00 - 17:00)
     Attendees: Bruce, Daniel, Dave, Sang, Syed
@@ -15,7 +15,7 @@
 
 
 
-160310 Tuesday Meeting 8 Week 9
+160310 Thursday Meeting 8 Week 9
     
     Venue: Lab (20:00 - 22:00)
     Attendees: Bruce, Daniel, Dave, Sang, Syed
