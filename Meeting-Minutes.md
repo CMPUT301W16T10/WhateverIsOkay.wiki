@@ -1,4 +1,30 @@
-160310 Thursday Meeting 8 Week 9
+160324 Thursday Meeting 10 Week 11
+    
+    Venue: Lab (16:00 - 17:00)
+    Attendees: Bruce, Daniel, Dave, Sang, Syed
+    Regrets: None
+    
+    - Updates for UI:
+        - isolate user profile
+        - change button color
+        - more spaces between buttons 
+
+    - Wow Factor
+        - filtering
+            - genre
+            - age [provide age level 0-10, 10-15, 16-20 or drop box for min and max ]
+            - platform
+            - players (min #)
+            - players (max #)
+            - other params
+	
+    - chat
+
+    - friends
+		- private items only friends can see
+
+
+160317 Thursday Meeting 9 Week 10
     
     Venue: Lab (16:00 - 17:00)
     Attendees: Bruce, Daniel, Dave, Sang, Syed
