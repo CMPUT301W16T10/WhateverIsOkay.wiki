@@ -18,10 +18,10 @@
             - players (max #)
             - other params
 	
-    - chat
+        - chat
 
-    - friends
-		- private items only friends can see
+        - friends
+            - private items only friends can see
 
 
 160317 Thursday Meeting 9 Week 10
