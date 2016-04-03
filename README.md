@@ -1,0 +1,1 @@
+- We are using API 21 with Google API since AVDs prior to API 21 does not have Google API support.
