@@ -11,7 +11,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testAddItem</a> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI11</a></td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testAddItem</a>, <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI11</a></td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
