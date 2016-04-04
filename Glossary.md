@@ -10,7 +10,7 @@
 
 **Owner:** the user who owns the Game.
 
-**Platform:** Included in the item description. Refers to the type of game. Can be board game, PlayStation 3 or XBOX. 
+**Platform:** Included in the item description. Refers to the type of game. Can be board game, PlayStation 3 or XBOX, etc. 
 
 **Players:** Individuals playing the game specified. In the item description, this indicates the recommended number of players that can play the specified game at the same time.
 
