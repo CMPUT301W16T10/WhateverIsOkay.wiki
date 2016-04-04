@@ -1,6 +1,6 @@
 | Use Case # | Related User Story | Test Function(s) | 
 |------------|--------------------|------------------| 
-|   11       |      01.01.01      |[testAddItem](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
+|   11       |      01.01.01      |[testAddItem](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java), [testUI11](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java)|
 |   12       |      01.02.01      | [testUIComponents](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java)|
 |   13       |      01.03.01      |[testUIComponents](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java)|
 |   14       |      01.04.01      |[testEditItem](https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java)|
