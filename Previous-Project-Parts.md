@@ -1,4 +1,7 @@
-Addressed Feedback:<br/><br/>
+ 
+
+
+Project Part 3Addressed Feedback:<br/><br/>
 
 <table style="width:100%"><tr><td><q><i>- **Important** Put all the contents (code and documentation) in one project. For documents, use Wiki (as in one of your repositories).</i></q></td></tr></table>
 Combined the app code from GameShare repository with the WhateverIsOkay repository, deleting the GameShare repository in the process. Adapted various links to point to correct repository content, e.g. Test Cases.<br/><br/>
