@@ -1,2 +1,2 @@
-<a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/docs/UML%20Class%20Diagram%20Documents/UML_Diagram2.png?raw=true">
- <img src="https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/docs/UML%20Class%20Diagram%20Documents/UML_Diagram2.png?raw=true" alt="UML Class Diagram" style="width:304px;height:228px;"></a>
+<a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/docs/UML%20Class%20Diagram%20Documents/UML_Diagram3.png?raw=true">
+ <img src="https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/docs/UML%20Class%20Diagram%20Documents/UML_Diagram3.png?raw=true" alt="UML Class Diagram" style="width:304px;height:228px;"></a>
