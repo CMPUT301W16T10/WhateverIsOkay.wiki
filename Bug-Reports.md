@@ -1,1 +1,0 @@
-Class Method Line / what you were doing / Error message
