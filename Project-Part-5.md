@@ -43,4 +43,4 @@ App UI testing and Unit Tests are included in the source code.
 <a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/wiki/Reuse-Statements" target="_blank"> Link to the Reuse Statements Wiki page </a>
 
 <b>Video Demo</b><br/>
-<a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/wiki/Reuse-Statements" target="_blank"> INSERT CORRECT LINK </a>
+<a href="https://archive.org/details/GameshareDemoVideo" target="_blank"> Video Link to GameShare Demo in Archive </a>
