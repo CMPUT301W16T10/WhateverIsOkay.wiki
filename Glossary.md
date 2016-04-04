@@ -1,6 +1,6 @@
 ###**Terms**
 
-**Age:** Included in the item description. Refers to minimum age required to reasonably enjoy the specified game.  
+**Min. Age:** Included in the item description. Refers to minimum age required to reasonably enjoy the specified game.  
 
 **Application:** refers to the Android Application that is being created by this team.
 
@@ -14,7 +14,7 @@
 
 **Players:** Individuals playing the game specified. In the item description, this indicates the recommended number of players that can play the specified game at the same time.
 
-**Time Required:** Included in the item description. Refers to a reasonable amount of time required to finish an average game.
+**Min. Playtime:** Included in the item description. Refers to a reasonable amount of time required to finish an average game.
 
 **User:** the person using the application.
 
