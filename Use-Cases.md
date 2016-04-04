@@ -104,7 +104,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testViewItem</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testViewItem</a>, <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI12</a></td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -186,7 +186,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testSelectItem</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testSelectItem</a>, <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI13</a></td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -260,7 +260,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testEditItem</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testEditItem</a>, <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI14</a></td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -343,7 +343,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testDeleteItem</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testDeleteItem</a>, <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI15</a></td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -425,7 +425,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testUserProfile</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testUserProfile</a>, <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI31</a></td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -496,7 +496,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testUpdateProfile</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testUpdateProfile</a>, <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI32</a></td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -587,7 +587,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testGetOwnerInfo</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testGetOwnerInfo</a>, <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI33</a></td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -673,7 +673,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testSearchKeyword</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testSearchKeyword</a>, <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI41</a></td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -759,7 +759,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testSearchAllThings</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testSearchAllThings</a>, <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI42</a></td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -839,7 +839,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testBid</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testBid</a>, <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI51</a></td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -1138,7 +1138,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testBidsOnItems</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testBidsOnItems</a>, <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI55</a></td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -1453,7 +1453,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testViewBorrowedItems</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testViewBorrowedItems</a>, <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI61</a></td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
@@ -1536,7 +1536,7 @@
   </tr>
   <tr>
     <td> <b>Test Function(s) </b></td>
-    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testViewItemsBeingBorrowed</a> </td>
+    <td> <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/ItemTest.java" target="_blank">testViewItemsBeingBorrowed</a>, <a href = "https://github.com/CMPUT301W16T10/WhateverIsOkay/blob/master/app/src/androidTest/java/com/example/suhussai/gameshare/AppUITesting.java" target="_blank">testUI62</a></td>
   </tr>
   <tr>
     <td> <b>Participating Actors </b></td>
