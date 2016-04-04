@@ -34,7 +34,8 @@ App UI testing and Unit Tests are included in the source code.
 <a href="https://github.com/CMPUT301W16T10/WhateverIsOkay/wiki/Reuse-Statements" target="_blank"> Link to the Reuse Statements Wiki page </a> 
 
 
-Project Part 3 Addressed Feedback:<br/><br/>
+### Project Part 4 Link(s): <br/>
+Addressed Feedback:<br/><br/>
 
 <table style="width:100%"><tr><td><q><i>- **Important** Put all the contents (code and documentation) in one project. For documents, use Wiki (as in one of your repositories).</i></q></td></tr></table>
 Combined the app code from GameShare repository with the WhateverIsOkay repository, deleting the GameShare repository in the process. Adapted various links to point to correct repository content, e.g. Test Cases.<br/><br/>
